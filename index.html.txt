@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureGlow - Sữa Rửa Mặt Thiên Nhiên</title>
+    <style>
+        /* CSS Reset & Cơ bản */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f9fdfd; color: #333; line-height: 1.6; }
+
+        /* Header */
+        header { background: #fff; padding: 20px 10%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05); sticky: top; }
+        .logo { font-size: 24px; font-weight: bold; color: #2ecc71; }
+        .btn-buy { background: #2ecc71; color: white; padding: 10px 25px; border-radius: 25px; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        .btn-buy:hover { background: #27ae60; }
+
+        /* Hero Section */
+        .hero { display: flex; align-items: center; padding: 80px 10%; min-height: 80vh; background: linear-gradient(135deg, #e0f7fa 0%, #f9fdfd 100%); }
+        .hero-text { flex: 1; }
+        .hero-text h1 { font-size: 3rem; color: #2c3e50; margin-bottom: 20px; }
+        .hero-text p { font-size: 1.2rem; color: #7f8c8d; margin-bottom: 30px; }
+        .hero-image { flex: 1; text-align: center; }
+        .hero-image img { max-width: 80%; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+
+        /* Đặc điểm nổi bật */
+        .features { padding: 80px 10%; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; text-align: center; }
+        .feature-card { padding: 30px; background: white; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .feature-card h3 { color: #2ecc71; margin-bottom: 15px; }
+
+        /* Nút kêu gọi hành động (CTA) */
+        .cta-section { padding: 100px 10%; text-align: center; background: #2c3e50; color: white; }
+        .cta-section h2 { margin-bottom: 20px; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; text-align: center; }
+            .hero-text h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">PureGlow</div>
+        <nav>
+            <a href="#" class="btn-buy">Mua Ngay</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Làn da sạch mịn,<br>Tự tin tỏa sáng</h1>
+            <p>Sữa rửa mặt PureGlow với chiết xuất từ trà xanh và lô hội giúp loại bỏ 99% bụi bẩn mà vẫn giữ được độ ẩm tự nhiên cho da.</p>
+            <a href="#" class="btn-buy" style="padding: 15px 40px; font-size: 1.1rem;">Khám Phá Ngay</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Sữa rửa mặt">
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="feature-card">
+            <h3>🍃 100% Thiên Nhiên</h3>
+            <p>Thành phần thảo mộc an toàn cho mọi loại da, kể cả da nhạy cảm.</p>
+        </div>
+        <div class="feature-card">
+            <h3>💧 Cấp Ẩm Chuyên Sâu</h3>
+            <p>Không gây cảm giác khô căng sau khi sử dụng.</p>
+        </div>
+        <div class="feature-card">
+            <h3>✨ Làm Sạch Sâu</h3>
+            <p>Len lỏi vào lỗ chân lông để lấy đi bã nhờn và bụi mịn.</p>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <h2>Sẵn sàng cho một làn da khỏe mạnh?</h2>
+        <p>Ưu đãi giảm giá 20% cho khách hàng mới trong hôm nay!</p>
+        <br><br>
+        <a href="#" class="btn-buy">Nhận Ưu Đãi Ngay</a>
+    </section>
+
+    <footer style="text-align: center; padding: 40px; color: #bdc3c7;">
+        &copy; 2026 PureGlow Cosmetics. All rights reserved.
+    </footer>
+
+</body>
+</html>
